@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+  <title>Chapter 3: Toddlers and Preschoolers with SLI — Detailed Summary</title>
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f7f9fc;
+      color: #1a2639;
+      line-height: 1.6;
+      padding: 2rem 1.5rem;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 2.5rem;
+      box-shadow: 0 25px 50px -12px rgba(0,0,0,0.15);
+      overflow: hidden;
+      padding: 2.5rem 2.8rem;
+      border: 1px solid #eef2f6;
+    }
+
+    /* header */
+    .chapter-head {
+      margin-bottom: 2.5rem;
+      border-bottom: 2px dashed #cbd5e1;
+      padding-bottom: 1.8rem;
+    }
+
+    .chapter-head h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 600;
+      font-size: 2.4rem;
+      letter-spacing: -0.01em;
+      color: #0b1e33;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      background: #1e3a5f;
+      color: white;
+      font-size: 1rem;
+      font-weight: 500;
+      padding: 0.25rem 1rem;
+      border-radius: 40px;
+      margin-left: 12px;
+    }
+
+    .sub {
+      color: #475569;
+      font-weight: 500;
+      margin-top: 8px;
+      font-size: 1.1rem;
+    }
+
+    /* cards / sections */
+    .section-card {
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 1.8rem 2rem;
+      margin-bottom: 2.2rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+      border: 1px solid #e9edf2;
+      transition: all 0.1s ease;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 1.8rem;
+      font-weight: 600;
+      font-size: 1.8rem;
+      color: #0f2b45;
+      border-left: 7px solid #3a7ca5;
+      padding-left: 1.4rem;
+    }
+
+    .section-title i {
+      color: #2c5f7d;
+      font-size: 1.8rem;
+      width: 2rem;
+    }
+
+    .term-block {
+      background: #f0f5fa;
+      padding: 1.5rem 1.8rem;
+      border-radius: 20px;
+      margin: 1.2rem 0;
+      border-left: 6px solid #1e4f6b;
+    }
+
+    .eng-term {
+      font-family: 'Space Grotesk', monospace;
+      font-weight: 700;
+      font-size: 1.3rem;
+      color: #003153;
+      letter-spacing: -0.2px;
+      border-bottom: 2px dotted #a0bbd0;
+      padding-bottom: 4px;
+      margin-bottom: 10px;
+      display: inline-block;
+    }
+
+    .ar-explanation {
+      font-size: 1.05rem;
+      color: #1e2f3e;
+      margin-top: 6px;
+    }
+
+    .grid-2col {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.8rem;
+    }
+
+    .bullet-list {
+      list-style: none;
+      margin-top: 12px;
+    }
+
+    .bullet-list li {
+      padding: 0.5rem 0 0.5rem 1.8rem;
+      position: relative;
+      font-weight: 500;
+    }
+
+    .bullet-list li i {
+      color: #2a6f97;
+      position: absolute;
+      left: 0;
+      top: 0.7rem;
+      font-size: 1rem;
+    }
+
+    /* ----- IMPROVED TABLE STYLES (responsive, readable, smaller font) ----- */
+    .table-responsive {
+      overflow-x: auto;
+      margin: 1.8rem 0;
+      border-radius: 18px;
+      border: 1px solid #dde5ed;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;          /* smaller font for better fit */
+      line-height: 1.5;
+      min-width: 680px;           /* ensures table doesn't squeeze too much, but scrolls on mobile */
+      background: white;
+      table-layout: auto;
+      word-break: break-word;
+    }
+
+    th {
+      background: #1e3a5f;
+      color: white;
+      font-weight: 600;
+      padding: 14px 16px;
+      text-align: left;
+      font-size: 0.95rem;
+      white-space: nowrap;
+    }
+
+    td {
+      background: #fbfdff;
+      padding: 12px 16px;
+      border-bottom: 1px solid #dee7ef;
+      vertical-align: top;
+    }
+
+    /* for subgroup small table */
+    .subgroup-table {
+      min-width: 500px;
+      font-size: 0.9rem;
+    }
+
+    .subgroup-table th, .subgroup-table td {
+      text-align: center;
+      padding: 10px 8px;
+    }
+
+    .subgroup-table th:first-child, 
+    .subgroup-table td:first-child {
+      text-align: left;
+      font-weight: 600;
+    }
+
+    /* Mindmap */
+    .mindmap {
+      background: #e7f0f9;
+      border-radius: 28px;
+      padding: 1.6rem 2rem;
+      margin: 2rem 0;
+    }
+
+    .key-chip {
+      display: inline-block;
+      background: #0b2a41;
+      color: white;
+      border-radius: 40px;
+      padding: 0.25rem 1.2rem;
+      font-weight: 500;
+      font-size: 0.9rem;
+      margin-right: 8px;
+      margin-bottom: 6px;
+    }
+
+    .footer-note {
+      margin-top: 2.5rem;
+      text-align: right;
+      font-weight: 500;
+      color: #5e7180;
+      border-top: 1px solid #d7e0e8;
+      padding-top: 1.8rem;
+      font-size: 1rem;
+    }
+
+    @media (max-width: 700px) {
+      .container { padding: 1.5rem; }
+      .grid-2col { grid-template-columns: 1fr; }
+      .chapter-head h1 { font-size: 1.9rem; }
+      .section-title { font-size: 1.5rem; }
+    }
+
+    .en-phrase {
+      background: transparent;
+      font-weight: 700;
+      color: #15415b;
+    }
+
+    i {
+      margin-right: 8px;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  
+  <!-- HEADER -->
+  <div class="chapter-head">
+    <h1>
+      <i class="fas fa-book-open" style="color: #1f4e6f;"></i> 
+      Chapter 3: Toddlers and Preschoolers with Specific Language Impairment (SLI)
+      <span class="badge">comprehensive summary</span>
+    </h1>
+    <div class="sub">
+      <i class="fas fa-file-pdf"></i> الملف الثاني
+    </div>
+  </div>
+
+  <!-- TASKS / IDENTIFICATION (page 2) -->
+  <div class="section-card">
+    <div class="section-title">
+      <i class="fas fa-bullseye"></i> 
+      <span>Clinical marker tasks & identification value (p.2)</span>
+    </div>
+    <div class="term-block">
+      <div class="eng-term">tasks incorporating verb tense marking, NWR, and sentence recall</div>
+      <div class="ar-explanation"><strong>شرح عربي :</strong> المهام التي تتضمن <span class="en-phrase">verb tense marking</span> (تصريف الزمن للفعل)، و<span class="en-phrase">NWR (Nonword Repetition)</span> (إعادة الكلمات غير الحقيقية)، و<span class="en-phrase">sentence recall</span> (استرجاع الجمل). تعتبر هذه الأدوات فعّالة في: 
+        <br>❶ التعرف على الأطفال الصغار الذين يعانون من <span class="en-phrase">SLI</span>.
+        <br>❷ تمييز الأطفال ذوي <span class="en-phrase">SLI</span> عن الأطفال الذين لديهم اضطرابات أخرى مثل <span class="en-phrase">ADHD</span>.
+        <br>❸ التنبؤ بالأطفال المعرضين لاستمرار المشكلة اللغوية مقابل الذين قد "يتجاوزون" التأخر اللغوي المبكر (<span class="en-phrase">outgrow early language delay</span>).</div>
+    </div>
+  </div>
+
+  <!-- WHAT IS SLI + CAUSES (page 3,4,5) -->
+  <div class="section-card">
+    <div class="section-title">
+      <i class="fas fa-dna"></i> 
+      <span>Definition & Causes of SLI</span>
+    </div>
+    <div class="grid-2col">
+      <div>
+        <div class="eng-term">Specific Language Impairment (SLI)</div>
+        <div class="ar-explanation"><strong>اضطراب اللغة النوعي:</strong> اضطراب في تطور اللغة دون وجود سبب واضح كفقدان السمع، التوحد، أو إصابة عصبية. يؤثر على اكتساب اللغة والفهم والتعبير.</div>
+        <div class="eng-term" style="margin-top: 20px;">Cause of SLI is unknown, strong genetic link</div>
+        <div class="ar-explanation">السبب غير معروف لكن الاكتشافات الحديثة تشير إلى رابط جيني قوي. 50–70% من الأطفال المصابين لديهم فرد واحد على الأقل في العائلة يعاني من الاضطراب.</div>
+        <div class="eng-term">Learning more than one language does NOT cause SLI</div>
+        <div class="ar-explanation">تعلم أكثر من لغة لا يسبب SLI. الاضطراب يمكن أن يصيب متعددي اللغات وأحاديي اللغة.</div>
+      </div>
+      <div>
+        <div class="eng-term">Risk factors / predictors (p.5)</div>
+        <ul class="bullet-list">
+          <li><i class="fas fa-circle"></i><span class="en-phrase">family history of literacy/communication problems</span> — تاريخ عائلي لمشاكل القراءة أو التواصل</li>
+          <li><i class="fas fa-circle"></i><span class="en-phrase">birth order</span> — الترتيب الولادي (الأطفال الأصغر أكثر عرضة)</li>
+          <li><i class="fas fa-circle"></i><span class="en-phrase">parents' education level, particularly mother's</span> — مستوى تعليم الوالدين خاصة الأم</li>
+          <li><i class="fas fa-circle"></i><span class="en-phrase">Gender: males appear more at risk, but conflicting data</span> — الذكور أكثر عرضة لكن البيانات متضاربة</li>
+          <li><i class="fas fa-circle"></i><span class="en-phrase">difficulties with SLI markers:</span> verb morphological learning, sentence recall, NWR (Nonword Repetition)</li>
+          <li><i class="fas fa-circle"></i><span class="en-phrase">Low socioeconomic status (SES)</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- EARLY SYMPTOMS (pages 6,7) -->
+  <div class="section-card">
+    <div class="section-title">
+      <i class="fas fa-child"></i> 
+      <span>Early symptoms of SLI (Preschool / Toddlers)</span>
+    </div>
+    <div class="grid-2col">
+      <div>
+        <div class="eng-term">Late talker history</div>
+        <div class="ar-explanation">غالباً لديه تاريخ من تأخر الكلام (الوصول لمراحل اللغة المنطوقة متأخراً عن الأقران).</div>
+        <ul class="bullet-list">
+          <li><i class="fas fa-comment-slash"></i><span class="en-phrase">Be late to put words together into sentences.</span> — تأخر تركيب الكلمات في جمل.</li>
+          <li><i class="fas fa-comment-slash"></i><span class="en-phrase">Struggle to learn new words and make conversation.</span></li>
+          <li><i class="fas fa-comment-slash"></i><span class="en-phrase">Difficulty following directions, not stubbornness but comprehension deficit.</span></li>
+          <li><i class="fas fa-comment-slash"></i><span class="en-phrase">Frequent grammatical errors when speaking.</span></li>
+        </ul>
+      </div>
+      <div>
+        <div class="eng-term">Social-communicative & prelinguistic signs (p.7)</div>
+        <ul class="bullet-list">
+          <li><i class="fas fa-eye"></i><span class="en-phrase">Do not engage frequently in joint attention</span> (establishing joint reference with adult) — قلة الانتباه المشترك.</li>
+          <li><i class="fas fa-hand-peace"></i><span class="en-phrase">Reduced ability to produce symbolic gestures</span> (bye, thumb up) — إيماءات رمزية أقل.</li>
+          <li><i class="fas fa-gamepad"></i><span class="en-phrase">Difficulty in reciprocal interactions</span> (peekaboo) — صعوبة التفاعل التبادلي.</li>
+          <li><i class="fas fa-baby"></i><span class="en-phrase">Limited forms of babbling; reduced occurrences of certain types, limited vowel repertoire, phonological patterns.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div style="margin-top: 16px; background: #eef4fa; padding: 1rem 1.5rem; border-radius: 20px;">
+      <i class="fas fa-link"></i> <span class="en-phrase">Source: https://www.nidcd.nih.gov/health/specific-language-impairment</span>
+    </div>
+  </div>
+
+  <!-- SELF READING TABLE 3.3 - FACTORS PREDICTING CONTINUING PROBLEMS (page 8,9,10) -->
+  <div class="section-card">
+    <div class="section-title">
+      <i class="fas fa-table"></i> 
+      <span>TABLE 3.3 · Factors Potentially Predicting Continuing Language Problems</span>
+    </div>
+    <div class="mindmap">
+      <i class="fas fa-sitemap"></i> <strong>Mind map snapshot:</strong> communicative intentions, symbolic gestures, play · babbling/phonology · verb vocabulary · severity · socialization/behavior · comprehension · clinical markers.
+    </div>
+    
+    <!-- Factor 1 -->
+    <div class="eng-term">Factor: Communicative intentions, symbolic gestures, and play</div>
+    <div class="table-responsive">
+      <table>
+        <thead><tr><th>Explanation (English from file)</th><th>شرح بالعربية</th></tr></thead>
+        <tbody>
+          <tr><td>Production of symbolic gestures in familiar script routines reduced</td><td>إنتاج الإيماءات الرمزية في الروتينات المألوفة أقل.</td></tr>
+          <tr><td>Ability to produce symbolic gestures positively related to comprehension vocabulary level</td><td>القدرة على إنتاج الإيماءات الرمزية ترتبط إيجابياً بمستوى المفردات الاستيعابية.</td></tr>
+          <tr><td>Less frequent use of gesture generally (may be related to reduction in frequency of communicative intentions produced gesturally)</td><td>استخدام أقل للإيماءات عموماً (مرتبط بانخفاض النوايا التواصلية الإيمائية).</td></tr>
+          <tr><td>Range of communicative intentions used appropriate, but frequency reduced</td><td>نطاق النوايا التواصلية مناسب لكن التكرار أقل.</td></tr>
+          <tr><td>Reduction in frequency with which comment/joint attention communicative intentions used</td><td>انخفاض استخدام نوايا التعليق/الانتباه المشترك.</td></tr>
+          <tr><td>Less use of representational, communicative gesture</td><td>استخدام أقل للإيماءات التمثيلية التواصلية.</td></tr>
+          <tr><td>Greater use of complementary gesture (same meaning as word) and less use of supplementary gesture (add meaning)</td><td>استخدام أكبر للإيماءات المكملة (نفس معنى الكلمة) وأقل للإيماءات الإضافية (تضيف معنى).</td></tr>
+          <tr><td>Grouping and manipulation of play objects but less thematic/combinatorial play</td><td>تجميع ومعالجة أغراض اللعب لكن لعب موضوعي/تركيبي أقل.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="eng-term" style="margin-top: 30px;">Factor: Babbling and phonology</div>
+    <div class="table-responsive">
+      <table>
+        <thead><tr><th>Explanation (English)</th><th>الشرح العربي</th></tr></thead>
+        <tbody>
+          <tr><td>Less language growth for children with higher occurrences of vowel babble and greater language growth for children with consonantal babble</td><td>نمو لغوي أقل لمن لديهم مناغاة حروف علة أكثر، ونمو أكبر لمن لديهم مناغاة حروف ساكنة.</td></tr>
+          <tr><td>Greater language growth related to greater babble complexity</td><td>نمو لغوي أكبر يرتبط بتعقيد أكبر في المناغاة.</td></tr>
+          <tr><td>Less complex syllable structure (e.g., CV versus CVC versus C1VC2V)</td><td>بنية مقطعية أقل تعقيداً.</td></tr>
+          <tr><td>Fewer consonants in phonetic repertoire, with less than four to five at 24 months and limited vowel repertoire</td><td>عدد أقل من الحروف الساكنة (أقل من 4-5 بعمر 24 شهر) ومخزون محدود من حروف العلة.</td></tr>
+          <tr><td>Phonological patterns at 36 months that include vowel errors, glottal stops or /h/ substitutions for consonants, many occurrences of initial consonant and final consonant deletion, and back-consonant substitutions for front</td><td>أنماط صوتية بعمر 36 شهر تشمل أخطاء الحروف المتحركة، استبدال الهمزة أو /h/، حذف الحرف الساكن الأول والأخير، واستبدال الحروف الخلفية بالأمامية.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="eng-term" style="margin-top: 30px;">Factor: Verb vocabulary size and growth</div>
+    <div class="table-responsive">
+      <table>
+        <thead><tr><th>Explanation</th><th>الشرح</th></tr></thead>
+        <tbody>
+          <tr><td>Low proportion of verb words in early vocabulary</td><td>نسبة منخفضة من الأفعال في المفردات المبكرة.</td></tr>
+          <tr><td>Slower than expected growth in verb vocabulary</td><td>نمو أبطأ من المتوقع في مفردات الأفعال.</td></tr>
+          <tr><td>Fewer verb words that occur less frequently in the language</td><td>عدد أقل من الأفعال قليلة التكرار في اللغة.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="eng-term">Factor: Severity of delay</div>
+    <div class="table-responsive">
+      <table>
+        <thead><tr><th>Explanation</th><th>الشرح</th></tr></thead>
+        <tbody>
+          <tr><td>Greater language delay indicating less optimism for spontaneous recovery</td><td>التأخر الأكبر يعني تفاؤل أقل بالتعافي التلقائي.</td></tr>
+          <tr><td>Very low expressive vocabulary size (zero to eight words) at 2 years of age</td><td>حجم مفردات تعبيري منخفض جداً (0-8 كلمات) بعمر سنتين.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="eng-term">Factor: Socialization and behavior</div>
+    <div class="table-responsive">
+      <table>
+        <thead><tr><th>Explanation</th><th>الشرح</th></tr></thead>
+        <tbody>
+          <tr><td>Possible deficits in social skills (e.g., smiling appropriately, playing social games)</td><td>عجز محتمل في المهارات الاجتماعية (الابتسامة المناسبة، الألعاب الاجتماعية).</td></tr>
+          <tr><td>More passive communicators who initiate communication and nonverbal interactions less</td><td>متواصلون سلبيون، يبادرون تواصلاً وتفاعلاً غير لفظي أقل.</td></tr>
+          <tr><td>Possibly overactive and difficult to manage; seemingly short attention span</td><td>فرط نشاط وصعوبة في الإدارة، مدى انتباه قصير.</td></tr>
+          <tr><td>Less language growth in children with behavior problems</td><td>نمو لغوي أقل لدى الأطفال ذوي المشكلات السلوكية.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="eng-term">Factor: Comprehension</div>
+    <div class="table-responsive">
+      <table>
+        <thead><tr><th>Explanation</th><th>الشرح</th></tr></thead>
+        <tbody>
+          <tr><td>Comprehension language delays accompanying expressive language delays</td><td>تأخر الفهم اللغوي مرافق لتأخر التعبير.</td></tr>
+          <tr><td>Comprehension delay with large gap between expressive and comprehension abilities</td><td>تأخر فهمي مع فجوة كبيرة بين التعبير والاستيعاب.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="eng-term">Factor: Clinical markers</div>
+    <div class="table-responsive">
+      <table>
+        <thead><tr><th>Explanation</th><th>الشرح</th></tr></thead>
+        <tbody>
+          <tr><td>Slower-than-expected acquisition of early verb morphological markers during second year of life</td><td>اكتساب أبطأ لعلامات الصرف الفعلي المبكرة في السنة الثانية.</td></tr>
+          <tr><td>Poor performance on nonword and possible word repetition tasks, particularly those that account for early phonological acquisition</td><td>أداء ضعيف في مهمة NWR وإعادة الكلمات، خاصة التي تراعي الاكتساب الصوتي المبكر.</td></tr>
+          <tr><td>Difficulties with sentence repetition (sentence recall) tasks</td><td>صعوبات في مهمة استرجاع الجمل.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div style="margin-top: 6px;"><span class="en-phrase">Reference: Reed, Vicki A. Introduction to Children with Language Disorders, An, 5th Edition. Pearson, 20170414. VitalBook file.</span></div>
+  </div>
+
+  <!-- OLDER CHILDREN / ADULTS SYMPTOMS (p.11) -->
+  <div class="section-card">
+    <div class="section-title">
+      <i class="fas fa-user-graduate"></i> 
+      <span>Symptoms common in older children and adults with SLI (p.11)</span>
+    </div>
+    <div class="grid-2col">
+      <ul class="bullet-list">
+        <li><i class="fas fa-times-circle"></i><span class="en-phrase">Limited use of complex sentences.</span></li>
+        <li><i class="fas fa-times-circle"></i><span class="en-phrase">Difficulty finding the right words.</span> (word-finding difficulties)</li>
+        <li><i class="fas fa-times-circle"></i><span class="en-phrase">Difficulty understanding figurative language.</span></li>
+        <li><i class="fas fa-times-circle"></i><span class="en-phrase">Reading problems.</span></li>
+        <li><i class="fas fa-times-circle"></i><span class="en-phrase">Disorganized storytelling and writing.</span></li>
+        <li><i class="fas fa-times-circle"></i><span class="en-phrase">Frequent grammatical and spelling errors.</span></li>
+      </ul>
+    </div>
+    <p class="ar-explanation">على الرغم من أن بعض المتأخرين بالكلام يلحقون بأقرانهم، فإن أطفال SLI لديهم صعوبات لغوية مستمرة.</p>
+  </div>
+
+  <!-- SUBGROUPS (pages 12,13,14) -->
+  <div class="section-card">
+    <div class="section-title">
+      <i class="fas fa-users"></i> 
+      <span>Subgroups of Young Children with SLI (heterogeneous group)</span>
+    </div>
+    <div class="eng-term">Two likely subgroups (p.12-13):</div>
+    <div style="display: flex; gap: 20px; flex-wrap: wrap; margin: 20px 0;">
+      <div style="flex:1; background: #e5ecf3; border-radius: 20px; padding: 1.5rem;">
+        <span class="en-phrase" style="font-size: 1.3rem;">1. Both comprehension and expression difficulties</span>
+        <div class="ar-explanation">(receptive-expressive language disorder) صعوبات في الفهم والتعبير معاً.</div>
+      </div>
+      <div style="flex:1; background: #e5ecf3; border-radius: 20px; padding: 1.5rem;">
+        <span class="en-phrase" style="font-size: 1.3rem;">2. Expression difficulties</span>
+        <div class="ar-explanation">(significantly less impaired receptive language with a sizeable gap) تعبير ضعيف مع استيعاب أفضل بكثير (فجوة كبيرة).</div>
+      </div>
+    </div>
+    <div class="eng-term">Third subgroup: comprehension-only difficulties? Little research suggests it (rare).</div>
+    <div class="ar-explanation">مجموعة ثالثة محتملة: صعوبات فهم فقط بدون مشاكل تعبيرية، لكن الأبحاث قليلة.</div>
+    
+    <!-- table page 14: Examples of Areas of Deficit Leading to Some Possible Subgroups -->
+    <div style="margin-top: 28px;">
+      <div class="eng-term">Examples of Areas of Deficit Leading to Some Possible Subgroups (p.14)</div>
+      <div class="table-responsive">
+        <table class="subgroup-table">
+          <thead><tr><th>Subgroup</th><th>Expression</th><th>Comprehension</th><th>phonology</th><th>gestures</th><th>Socialization</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>x</td><td>x</td><td>x</td><td>x</td><td>x</td></tr>
+            <tr><td>2</td><td>x</td><td>x</td><td>x</td><td>x</td><td></td></tr>
+            <tr><td>3</td><td>x</td><td>x</td><td>x</td><td></td><td>x</td></tr>
+            <tr><td>4</td><td>x</td><td>x</td><td>x</td><td></td><td></td></tr>
+            <tr><td>5</td><td>x</td><td>x</td><td></td><td>x</td><td>x</td></tr>
+            <tr><td>6</td><td>x</td><td>x</td><td></td><td>x</td><td></td></tr>
+            <tr><td>7</td><td>x</td><td>x</td><td></td><td></td><td>x</td></tr>
+            <tr><td>8</td><td>x</td><td>x</td><td></td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="ar-explanation">يوضح الجدول أن هناك تنوعاً في مواطن القصور (تعبير، فهم، فونولوجيا، إيماءات، تواصل اجتماعي) مما يؤدي لمجموعات فرعية محتملة.</div>
+    </div>
+  </div>
+
+  <!-- LANGUAGE CHARACTERISTICS (p.15) -->
+  <div class="section-card">
+    <div class="section-title">
+      <i class="fas fa-language"></i> 
+      <span>Language Characteristics of Toddlers and Preschoolers with SLI</span>
+    </div>
+    <div class="eng-term">SLI are a heterogeneous group</div>
+    <div class="ar-explanation">المجموعة غير متجانسة؛ ليس كل الأطفال يظهرون جميع المشاكل. بعض المشاكل نفسها تُلاحظ في أطفال المدارس والمراهقين ولكن بمستويات مختلفة.</div>
+    <div class="key-chip">Not all children will necessarily demonstrate all of these problems</div>
+    <div class="key-chip">same types of problems in school-aged children at different levels</div>
+  </div>
+
+  <!-- NEXT LECTURE (p.16) -->
+  <div class="section-card" style="background: #e2eaf3;">
+    <div class="section-title">
+      <i class="fas fa-forward"></i> 
+      <span>Next lecture (p.16)</span>
+    </div>
+    <div class="eng-term">SLI and the different aspects of language in Toddlers and preschoolers</div>
+    <div class="ar-explanation">المحاضرة القادمة: اضطراب اللغة النوعي وجوانب اللغة المختلفة لدى الأطفال الصغار ومرحلة ما قبل المدرسة.</div>
+  </div>
+
+  <!-- Extra: page 3 numbers? it's just filler, no info. Also pages with only "Self reading" etc covered -->
+  
+  <!-- FOOTER -->
+  <div class="footer-note">
+    <i class="far fa-registered"></i> Designed by Masa Al-Mahasneh ·
+  </div>
+
+  <!-- tiny key hints -->
+  <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px;">
+    <span class="key-chip"><i class="far fa-check-circle"></i> NWR = Nonword Repetition</span>
+    <span class="key-chip"><i class="far fa-check-circle"></i> SLI = Specific Language Impairment</span>
+    <span class="key-chip"><i class="far fa-check-circle"></i> SES = Socioeconomic Status</span>
+    <span class="key-chip"><i class="far fa-check-circle"></i> ADHD = Attention Deficit Hyperactivity Disorder</span>
+    <span class="key-chip"><i class="far fa-check-circle"></i> CV, CVC = syllable structures</span>
+  </div>
+  
+  <!-- assurance that all info included: pages 3-16 fully covered -->
+  <div style="font-size: 0.9rem; margin-top: 24px; color: #47647a; border-left: 4px solid #8ba5bc; padding-left: 18px;">
+    <i class="fas fa-clipboard-list"></i> يشمل كل الملف  </div>
+</div>
+</body>
+</html>
